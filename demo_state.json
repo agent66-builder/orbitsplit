@@ -1,0 +1,29 @@
+{
+  "bills": [
+    {
+      "id": "56779685",
+      "title": "Nasi Padang lunch \u2014 Warung Sederhana",
+      "memo": "ORBIT-56779685",
+      "total_stroops": 300000000,
+      "shares_stroops": [
+        100000000,
+        100000000,
+        100000000
+      ],
+      "payer_roles": [
+        "payer_ani",
+        "payer_budi",
+        "payer_citra"
+      ],
+      "escrow": "GD44X3Z7NW45WXNIUEC35SFBLUE3HQRXDUBAP2AVP3RQZMIDAELBFAFY",
+      "merchant": "GDU3TDW3PPBYTBY4W2DOMRBA53BCU3LJIUMYONLFAV32M22QNFKTMB6V",
+      "status": "released",
+      "pay_txs": {
+        "payer_ani": "1659fd2aabaef371fc2541aa3ed5bfd01df8dba7f0f671a2ceb0ecc610924e25",
+        "payer_budi": "c5496f879f5184f61ec26771e2e9e2194e65bf58592ce73b26792fee598beca1",
+        "payer_citra": "8d333466a1bf8d220f7ac5d3e52c208919a4e6bd1eef8be78e42fc0f164c0f3a"
+      },
+      "release_tx": "5106f750ab871c5171be5bc9835e58a37acf020f3318b28a3b065e6412dfb07b"
+    }
+  ]
+}
